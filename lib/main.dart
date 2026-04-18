@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:cherry_toast/cherry_toast.dart';
-import 'package:simple_alert_dialog/simple_alert_dialog.dart';
 import 'package:salomon_bottom_bar/salomon_bottom_bar.dart';
 import 'package:pertemuan5/page/beranda_page.dart';
 import 'package:pertemuan5/page/profile_page.dart';
